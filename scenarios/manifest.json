@@ -70,6 +70,12 @@
       "file": "toshi_sagi.json",
       "version": 1,
       "minAppVersion": "1.2"
+    },
+    {
+      "id": "johoShozai",
+      "file": "joho_shozai.json",
+      "version": 1,
+      "minAppVersion": "1.2"
     }
   ]
 }
